@@ -40,6 +40,7 @@ For the quickstart you need the following tools and instruments:
 
 ## Configuration
 After flash downloading FreeJoy device is set to its default configuration:
+
 <img src="https://camo.githubusercontent.com/5af959eac151147ef76863218b14f2dc473e91d9/68747470733a2f2f612e726164696b616c2e72752f6132392f313830372f33622f3931316235383635346162372e6a7067">
 
 You can change this configuration and map other functions to the device pins. The easiest way to configure your device is using [FreeJoy Configurator](https://github.com/vostrenkov/FreeJoyConfigurator) tool. Download its [latest release](https://github.com/vostrenkov/FreeJoyConfigurator/releases) and check [wiki page](https://github.com/vostrenkov/FreeJoyConfigurator/wiki) for detailed information. 
