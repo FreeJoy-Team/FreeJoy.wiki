@@ -22,11 +22,10 @@ For the quickstart you need the following tools and instruments:
 <img src="https://b.radikal.ru/b31/1911/26/438741a2a25a.png" height=500>
 
 * Now click "Target->Program & Verify" and in appeared window press "Start". The process of programming will now start:
-<img src="https://a.radikal.ru/a29/1911/f5/c6a089e4bd00.png">
 <img src="https://a.radikal.ru/a36/1911/cb/567f4254d977.png">
 
 * After successful programming unplug all connections and connect your BluePill device to your PC with an USB cable. 
-* FreeJoy device should now appear in your system as a game controller.
+* FreeJoy device should now appear in your system as a game controller:
 
 
 ## Flashing software with USB-UART converter
