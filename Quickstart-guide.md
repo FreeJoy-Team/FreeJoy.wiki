@@ -28,7 +28,7 @@ For the quickstart you need the following tools and instruments:
 
 * Set jumper for BOOT0 to 1 position:
 
-<img src="https://forum.movimentomaker.pt/uploads/default/original/1X/d2fec4547aef853b6331c7b8323b3beb324bc3ba.jpg">
+<img src="https://forum.movimentomaker.pt/uploads/default/original/1X/d2fec4547aef853b6331c7b8323b3beb324bc3ba.jpg" height=400>
 
 * Connect USB-UART converter to your PC
 * Run STM32 Flash Loader Demonstrator software
