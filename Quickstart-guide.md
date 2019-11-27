@@ -8,7 +8,12 @@ For the quickstart you need the following tools and instruments:
 
 ## Flashing software with ST-Link v2 debugger
 
-1. Connect ST-Link v2 to BluePill board as shown at picture below:
+* Connect ST-Link v2 to BluePill board as shown at picture below:
 <img src="https://a.radikal.ru/a10/1911/2f/496ee3061643.jpg">
-1. Plug ST-Link v2 to your PC
-1.
+* Plug ST-Link v2 to your PC
+* Run ST-Link Utility software
+* Click "File->Open File" and select hex file of latest FreeJoy release. Yoy should now see page of loaded binaries
+* Click "Target->Connect". After your device connect, you should see device info like device ID, flash size and device family in info block and internal memory view in main block.
+* Now click "Target->Program & Verify" and in appeared window press "Start". The process of programming will now start.
+* After successful programming unplug all connections and connect your BluePill device to your PC with an USB cable. FreeJoy device should now appear in your system as a game controller.
+* After successful connection
