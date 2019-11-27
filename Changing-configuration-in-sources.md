@@ -8,13 +8,13 @@ Device configuration is described in main.h file and it is loaded to the device 
 **Do not change** this value, it is needed for proper device work.
 
 ### .device_name[]
-This is how your device will be identificated. Maximum length is 20 bytes.
+This is how your device will be identificated. Maximum length is **20** bytes.
 
 ### .button_debounce_ms
-Minimum time after button press when new button press can be detected.
+Minimum time after button press when new button press can be detected. Recommended value is from 100ms to 300 ms. 
 
 ### .toggle_press_time_ms
-Logical button will be pressed during this period at toggle switch state change.
+Logical button will be pressed during this period at toggle switch state change. 
 
 ### .encoder_press_time_ms
 Logical button will be pressed during this period at encoder step.
