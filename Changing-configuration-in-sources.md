@@ -26,7 +26,7 @@ Time between two sequential USB packets from device to PC.
 
 Pins numeration starts from **A0** pin and ends at **PC15** pin. Total 30 pins of device can be used.
 
-Pins **A0-A7** (pins[0]-pins[7]) can be set to **AXIS_ANALOG**, **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN** modes.
+Pins **A0-A7** (**pins[0]-pins[7]**) can be set to **AXIS_ANALOG**, **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN** modes.
 
 All other pins can be set only to **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN** modes.
 
