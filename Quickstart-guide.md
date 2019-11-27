@@ -39,4 +39,7 @@ For the quickstart you need the following tools and instruments:
 * Connect your BluePill device to your PC with an USB cable. FreeJoy device should now appear in your system as a game controller.
 
 ## Configuration
+After flash downloading FreeJoy device is set to its default configuration:
+<img src="https://camo.githubusercontent.com/5af959eac151147ef76863218b14f2dc473e91d9/68747470733a2f2f612e726164696b616c2e72752f6132392f313830372f33622f3931316235383635346162372e6a7067">
+
 The easiest wait to configure your device is using [FreeJoy Configurator](https://github.com/vostrenkov/FreeJoyConfigurator) tool. Download its [latest release](https://github.com/vostrenkov/FreeJoyConfigurator/releases) and check [wiki page](https://github.com/vostrenkov/FreeJoyConfigurator/wiki) for detailed information. 
