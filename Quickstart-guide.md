@@ -11,3 +11,6 @@ For the quickstart you need the following tools and instruments:
 1. Connect ST-Link v2 to BluePill board as shown at picture below:
 
 <img src="https://a.radikal.ru/a10/1911/2f/496ee3061643.jpg">
+
+1. Plug ST-Link v2 to your PC
+1.
