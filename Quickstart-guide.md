@@ -9,7 +9,9 @@ For the quickstart you need the following tools and instruments:
 ## Flashing software with ST-Link v2 debugger
 
 * Connect ST-Link v2 to BluePill board as shown at picture below:
+
 <img src="https://a.radikal.ru/a10/1911/2f/496ee3061643.jpg">
+
 * Plug ST-Link v2 to your PC
 * Run ST-Link Utility software
 * Click "File->Open File" and select hex file of latest FreeJoy release. Yoy should now see page of loaded binaries
