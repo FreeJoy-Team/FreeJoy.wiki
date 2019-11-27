@@ -35,3 +35,5 @@ null
 
 ## Buttons block
 null
+
+**For successful applying new configuration make full chip erase before flash programming!**
