@@ -3,8 +3,7 @@ For the quickstart you need the following tools and instruments:
 * ST-Link v2 debugger or USB-UART converter
 * [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) (in case of ST-Link v2 debugger)
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (in case of USB-UART converter)
-* Latest release of FreeJoy binaries
-* Latest release of FreeJoy Configurator
+* [Latest release](https://github.com/vostrenkov/FreeJoy/releases) of FreeJoy binaries
 
 ## Flashing software with ST-Link v2 debugger
 
@@ -39,3 +38,5 @@ For the quickstart you need the following tools and instruments:
 * Set BOOT0 jumper to 0 position and unplug all connections
 * Connect your BluePill device to your PC with an USB cable. FreeJoy device should now appear in your system as a game controller.
 
+## Configuration
+The easiest wait to configure your device is using [FreeJoy Configurator](https://github.com/vostrenkov/FreeJoyConfigurator) tool. Download its [latest release](https://github.com/vostrenkov/FreeJoyConfigurator/releases) and check [wiki page](https://github.com/vostrenkov/FreeJoyConfigurator/wiki) for detailed information. 
