@@ -5,7 +5,7 @@ Device configuration is described in main.h file and it is loaded to the device 
 ## Advanced settings block
 
 ### .firmware version
-Do not change this value, it is needed for proper device behavior.
+Do not change this value, it is needed for proper device work.
 
 ### .device_name[]
 This is how your device will be identificated. Maximum length is 20 bytes.
