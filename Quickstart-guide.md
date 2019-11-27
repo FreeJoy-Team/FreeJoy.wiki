@@ -13,7 +13,10 @@ For the quickstart you need the following tools and instruments:
 
 * Connect ST-Link v2 to your PC
 * Run ST-Link Utility software
-* Click "File->Open File" and select hex file of latest FreeJoy release. Yoy should now see page of loaded binaries
+* Click "File->Open File" and select **hex** file of [latest FreeJoy release](https://github.com/vostrenkov/FreeJoy/releases). Yoy should now see page of loaded binaries:
+
+<img src="https://b.radikal.ru/b31/1911/26/438741a2a25a.png">
+
 * Click "Target->Connect". After your device connect, you should see device info like device ID, flash size and device family in info block and internal memory view in main block.
 * Now click "Target->Program & Verify" and in appeared window press "Start". The process of programming will now start.
 * After successful programming unplug all connections and connect your BluePill device to your PC with an USB cable. 
