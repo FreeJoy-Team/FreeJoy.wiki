@@ -60,32 +60,30 @@ Filter level. Available values from 0 to 3
 ### .buttons[i]
 
 Buttons configuration. Available values:
-		- BUTTON_NORMAL
-		- BUTTON_INVERTED
-		- BUTTON_TOGGLE
-		- TOGGLE_SWITCH
-		- TOGGLE_SWITCH_ON
-		- TOGGLE_SWITCH_OFF
-			
-		- POV1_UP
-		- POV1_RIGHT
-		- POV1_DOWN
-		- POV1_LEFT
-		- POV2_UP
-		- POV2_RIGHT
-		- POV2_DOWN
-		- POV2_LEFT
-		- POV3_UP
-		- POV3_RIGHT
-		- POV3_DOWN
-		- POV3_LEFT
-		- POV4_UP
-		- POV4_RIGHT
-		- POV4_DOWN
-		- POV4_LEFT
-			
-		- ENCODER_INPUT_A
-		- ENCODER_INPUT_B
+* BUTTON_NORMAL
+* BUTTON_INVERTED
+* BUTTON_TOGGLE
+* TOGGLE_SWITCH
+* TOGGLE_SWITCH_ON
+* TOGGLE_SWITCH_OFF
+* POV1_UP
+* POV1_RIGHT
+* POV1_DOWN
+* POV1_LEFT
+* POV2_UP
+* POV2_RIGHT
+* POV2_DOWN
+* POV2_LEFT
+* POV3_UP
+* POV3_RIGHT
+* POV3_DOWN
+* POV3_LEFT
+* POV4_UP
+* POV4_RIGHT
+* POV4_DOWN
+* POV4_LEFT
+* ENCODER_INPUT_A
+* ENCODER_INPUT_B
 
 ## Applying configuration
 **For successful configuration make full chip erase before flash programming!**
