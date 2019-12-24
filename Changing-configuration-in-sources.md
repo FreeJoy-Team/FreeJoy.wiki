@@ -31,7 +31,29 @@ Pins **A0-A7** (**pins[0]-pins[7]**) can be set to **AXIS_ANALOG**, **BUTTON_GND
 All other pins can be set only to **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN** modes.
 
 ## Axes block
-null
+
+### .axis_config.calib_min
+Calibration value for axis minimum 
+
+### .axis_config.calib_center
+
+Calibration value for axis center
+
+### .axis_config.calib_max
+
+Calibration value for axis maximum
+
+### .axis_config.autocalib
+
+Autocalibration anabled/disabled (1/0)
+
+### .axis_config.curve_shape[i] 
+
+10 Y values of curve points from 0% to 100%, where 0% is minimum calibrated value and 100% is maximum calibrated value 
+
+### .axis_config.filter 
+
+Filter level. Available values from 0 to 3
 
 ## Buttons block
 null
