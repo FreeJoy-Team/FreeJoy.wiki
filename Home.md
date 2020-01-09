@@ -4,7 +4,10 @@ Welcome to FreeJoy wiki page!
 * [Quickstart guide](https://github.com/vostrenkov/FreeJoy/wiki/Quickstart-guide)
 * [Configuration using graphical utility](https://github.com/vostrenkov/FreeJoy/wiki/Configuarion-with-visual-tool)
 * [Changing configuration in sources](https://github.com/vostrenkov/FreeJoy/wiki/Changing-configuration-in-sources)
+* [Linux guide] (https://github.com/vostrenkov/FreeJoy/wiki/Linux-Guide)
 
 ### References
-Thanks to [OpenSimHardware](https://github.com/OpenSimHardware) team for the idea and the inspiration. [Pedal & Button Controller](https://github.com/OpenSimHardware/PedalButtonController) project gave me the vector to start this work.
+Thanks to:
+* [OpenSimHardware](https://github.com/OpenSimHardware) with his [Pedal & Button Controller](https://github.com/OpenSimHardware/PedalButtonController) for the idea and the inspiration
+* [piccaso](https://github.com/piccaso) for [linux users guide](https://github.com/vostrenkov/FreeJoy/wiki/Linux-Guide)
 
