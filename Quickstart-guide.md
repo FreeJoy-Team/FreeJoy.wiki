@@ -13,7 +13,7 @@ For the quickstart you need the following tools and instruments:
 
 * Connect ST-Link v2 to your PC
 * Run ST-Link Utility software
-* Click "File->Open File" and select **hex** file of [latest FreeJoy release](https://github.com/vostrenkov/FreeJoy/releases). Yoy should now see page of loaded binaries:
+* Click **"File->Open File"** and select **hex** file of [latest FreeJoy release](https://github.com/vostrenkov/FreeJoy/releases). Yoy should now see page of loaded binaries:
 
 <img src="https://b.radikal.ru/b31/1911/26/438741a2a25a.png" height=500>
 
@@ -44,9 +44,9 @@ For the quickstart you need the following tools and instruments:
 
 * Connect USB-UART converter to your PC
 * Run STM32 Flash Loader Demonstrator software
-* Choose COM port of your converter and press "Next" until you get to file dialog window
-* Check "Download to device" and select hex file of latest FreeJoy release
-* Press "Next" and wait flashing to finish
+* Choose COM port of your converter and press **"Next"** until you get to file dialog window
+* Check **"Download to device"** and select hex file of latest FreeJoy release
+* Press **"Next"** and wait flashing to finish
 * Set BOOT0 jumper to 0 position and unplug all connections
 * Connect your BluePill device to your PC with an USB cable. FreeJoy device should now appear in your system as a game controller.
 
