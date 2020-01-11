@@ -17,11 +17,15 @@ For the quickstart you need the following tools and instruments:
 
 <img src="https://b.radikal.ru/b31/1911/26/438741a2a25a.png" height=500>
 
-* Click "Target->Connect". After your device connect, you should see device info like device ID, flash size and device family in info block and internal memory view in main block:
+* Click **"Target->Connect"**. After your device connect, you should see device info like device ID, flash size and device family in info block and internal memory view in main block:
 
 <img src="https://b.radikal.ru/b31/1911/26/438741a2a25a.png" height=500>
 
-* Now click "Target->Program & Verify" and in appeared window press "Start". The process of programming will now start:
+* Click **"Targert->Erase chip"** and **"OK"** in appeared window:
+
+<img src="https://c.radikal.ru/c03/2001/a9/9e466cce3105.png"/>
+
+* Now click **"Target->Program & Verify"** and in appeared window press **"Start"**. The process of programming will now start:
 <img src="https://a.radikal.ru/a36/1911/cb/567f4254d977.png">
 
 * After successful programming unplug all connections and connect your BluePill device to your PC with an USB cable. 
