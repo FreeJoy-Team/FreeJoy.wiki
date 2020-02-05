@@ -11,24 +11,24 @@ Device configuration is described in main.h file and it is loaded to the device 
 This is how your device will be identificated. Maximum length is **20** bytes.
 
 ### .button_debounce_ms
-Minimum time after button press when new button press can be detected. Recommended value is from 100ms to 300 ms. 
+Minimum time after button press when new button press can be detected. Recommended value is from 50ms to 100 ms. 
 
 ### .toggle_press_time_ms
 Logical button will be pressed during this period at toggle switch state change. 
 
 ### .encoder_press_time_ms
-Logical button will be pressed during this period at encoder step.
+Logical button will be pressed during this period at encoder step. Recommended value is from 5 to 20 ms.
 
 ### .exchange_period_ms
-Time between two sequential USB packets from device to PC.
+Time between two sequential USB packets from device to PC. Recommended value is from 2 to 5 ms.
 
 ## Pins block
 
 Pins numeration starts from **A0** pin and ends at **PC15** pin. Total 30 pins of device can be used.
 
-Pins **A0-A7** (**pins[0]-pins[7]**) can be set to **AXIS_ANALOG**, **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN** modes.
+Pins **A0-A7** (**pins[0]-pins[7]**) can be set to **AXIS_ANALOG**, **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN**, **TLE5011_CS**, **SHIFT_REG_CS**, **SHIFT_REG_DATA**  modes.
 
-All other pins can be set only to **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN** modes.
+All other pins can be set only to **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN**, **TLE5011_CS**, **SHIFT_REG_CS**, **SHIFT_REG_DATA** modes.
 
 ## Axes block
 
@@ -43,13 +43,63 @@ Calibration value for axis center
 
 Calibration value for axis maximum
 
-### .axis_config.autocalib
+### .axis_config.out_enabled
 
-Autocalibration anabled/disabled (1/0)
+Out enabling/disabling
+
+### .axis_config.magnet_offset
+
+Making axis output shifted by a half
+
+### .axis_config.inverted
+
+Inverts output
 
 ### .axis_config.curve_shape[i] 
 
 10 Y values of curve points from 0% to 100%, where 0% is minimum calibrated value and 100% is maximum calibrated value 
+
+### .axis_config.resolution
+
+Sets maximum axis resolution (for analog axes 12 bit is maximum)
+
+### .axis_config.dead_zone
+
+Center dead zone (value * 0.1%)
+
+### .axis_config.source_main
+
+Pin number of axis source
+
+### .axis_config.function
+
+Function applied to secondary axis source
+
+* 0 - None
+* 1 - Plus absolute
+* 2 - Plus relative
+* 3 - Minus absolute
+* 4 - Minus relative
+
+### .axis_config.source_secondary
+
+Number of axis (0 - 7) set as secondary source
+
+### .axis_config.decrement_button
+
+Number of logical button set as decrement button (for buttons to axes function)
+
+### .axis_config.center_button
+
+Number of logical button set as center button (for buttons to axes function)
+
+### .axis_config.increment_button
+
+Number of logical button set as increment button (for buttons to axes function)
+
+### .axis_config.step
+
+Step of incrementing/decrementing at button press. Values from 1 to 255
 
 ### .axis_config.filter 
 
