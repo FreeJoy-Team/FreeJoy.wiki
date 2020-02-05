@@ -136,6 +136,10 @@ Buttons configuration. Available values:
 * POV4_LEFT
 * ENCODER_INPUT_A
 * ENCODER_INPUT_B
+* RADIO_BUTTON1
+* RADIO_BUTTON2
+* RADIO_BUTTON3
+* RADIO_BUTTON4
 
 ## Applying configuration
 **For successful configuration make full chip erase before flash programming!**
