@@ -30,6 +30,8 @@ Pins **A0-A7** (**pins[0]-pins[7]**) can be set to **AXIS_ANALOG**, **BUTTON_GND
 
 All other pins can be set only to **BUTTON_GND**, **BUTTON_VCC**, **BUTTON_ROW**, **BUTTON_COLUMN**, **TLE5011_CS**, **SHIFT_REG_CS**, **SHIFT_REG_DATA** modes.
 
+If using serial devices like shift registers SCK pin should be selected (PB3). For TLE501x data pin PD5 and generator pin PB6 available are only available.
+
 ## Axes block
 
 ### .axis_config.calib_min
