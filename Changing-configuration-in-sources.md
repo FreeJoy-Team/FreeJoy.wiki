@@ -141,5 +141,25 @@ Buttons configuration. Available values:
 * RADIO_BUTTON3
 * RADIO_BUTTON4
 
+## Axes to buttons
+
+### .axes_to_buttons.points[i]
+
+Point of ranges ends. Points count must be (buttons_cnt + 1)
+
+### .axes_to_buttons.buttons_cnt
+
+Number of buttons from axis
+
+### .axes_to_buttons.is_enabled
+
+Is axis to buttons function enabled
+
+## Shifts
+
+### .shift_config.button
+
+Logical buttons set to shift
+
 ## Applying configuration
 **For successful configuration make full chip erase before flash programming!**
