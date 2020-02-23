@@ -161,5 +161,19 @@ Is axis to buttons function enabled
 
 Logical buttons set to shift
 
+## HID config
+
+### .vid
+
+USB VID
+
+### .pid
+
+USB PID
+
+### .is_dynamic_config
+
+Enable/disable removing not used buttons and axes from HID descriptor 
+
 ## Applying configuration
 **For successful configuration make full chip erase before flash programming!**
